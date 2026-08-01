@@ -1,0 +1,24 @@
+{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "bc3d5d52-d58f-4a13-86bc-e9ade12e651a"
+        },
+        {
+          "SchemaColumnUId": "1e236958-f206-4fde-8a0e-6783fc223424",
+          "Value": "PHN2ZyBpZD0iQ29tcG9uZW50XzQyM18zIiBkYXRhLW5hbWU9IkNvbXBvbmVudCA0MjMg4oCTIDMiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjM4IiBoZWlnaHQ9IjM4IiB2aWV3Qm94PSIwIDAgMzggMzgiPgogIDxyZWN0IGlkPSJSZWN0YW5nbGVfNjY5MyIgZGF0YS1uYW1lPSJSZWN0YW5nbGUgNjY5MyIgd2lkdGg9IjM4IiBoZWlnaHQ9IjM4IiBmaWxsPSJub25lIi8+CiAgPGcgaWQ9Ikdyb3VwXzc2OTQiIGRhdGEtbmFtZT0iR3JvdXAgNzY5NCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTkzMCAtNzA4KSI+CiAgICA8cGF0aCBpZD0iUGF0aF83MjU0IiBkYXRhLW5hbWU9IlBhdGggNzI1NCIgZD0iTTk0OCw3MjhjLTUuOCwwLTExLDQuMS0xMSwxMGgxMVoiIGZpbGw9IiNmZmYiLz4KICAgIDxjaXJjbGUgaWQ9IkVsbGlwc2VfMTM3NyIgZGF0YS1uYW1lPSJFbGxpcHNlIDEzNzciIGN4PSI1IiBjeT0iNSIgcj0iNSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTQ0IDcxNikiIGZpbGw9IiNmZmYiLz4KICAgIDxwYXRoIGlkPSJQYXRoXzcyNTUiIGRhdGEtbmFtZT0iUGF0aCA3MjU1IiBkPSJNOTUwLDcyOGgxMXYxSDk1MFoiIGZpbGw9IiNmZmYiLz4KICAgIDxwYXRoIGlkPSJQYXRoXzcyNTYiIGRhdGEtbmFtZT0iUGF0aCA3MjU2IiBkPSJNOTUwLDczMWg4djFoLThaIiBmaWxsPSIjZmZmIi8+CiAgICA8cGF0aCBpZD0iUGF0aF83MjU3IiBkYXRhLW5hbWU9IlBhdGggNzI1NyIgZD0iTTk1MCw3MzRoMTB2MUg5NTBaIiBmaWxsPSIjZmZmIi8+CiAgICA8cGF0aCBpZD0iUGF0aF83MjU4IiBkYXRhLW5hbWU9IlBhdGggNzI1OCIgZD0iTTk1MCw3MzdoNnYxaC02WiIgZmlsbD0iI2ZmZiIvPgogIDwvZz4KPC9zdmc+Cg=="
+        },
+        {
+          "SchemaColumnUId": "be95e737-14e9-4253-b0c4-e280da05434d",
+          "Value": "image/svg+xml"
+        },
+        {
+          "SchemaColumnUId": "d245dcaf-23bd-4b73-8718-26fdf38b443b",
+          "Value": "SectionIcon_App20220603_1618_27.svg"
+        }
+      ]
+    }
+  ]
+}

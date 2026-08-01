@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "718652e1-110e-4be8-b1e1-be32bf061f5c",
+    "Name": "AddTest",
+    "ModifiedOnUtc": "\/Date(1653554372000)\/",
+    "Parent": {
+      "UId": "21620f25-166f-42f1-8b4d-224a959040a3",
+      "Name": "BasePageProcessTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Add Test",
+    "DependsOn": []
+  }
+}

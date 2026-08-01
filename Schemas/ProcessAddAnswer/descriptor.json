@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "a1d6abfe-7f20-4533-bbd5-f4f4aa52dcd8",
+    "Name": "ProcessAddAnswer",
+    "ModifiedOnUtc": "\/Date(1653554407000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Open Page Add Answer",
+    "DependsOn": []
+  }
+}

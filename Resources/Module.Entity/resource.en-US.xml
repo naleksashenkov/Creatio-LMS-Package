@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Modules" />
+			<Item Name="Columns.CreatedBy.Caption" Value="Author" />
+			<Item Name="Columns.CreatedOn.Caption" Value="Date" />
+			<Item Name="Columns.CanSkip.Caption" Value="Can be Skipped" />
+			<Item Name="Columns.Course.Caption" Value="Course " />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Status.Caption" Value="Module Status" />
+			<Item Name="Columns.Text.Caption" Value="Module Text" />
+			<Item Name="Columns.YouTubeLink.Caption" Value="YouTube Link" />
+		</Items>
+	</Group>
+</Resources>

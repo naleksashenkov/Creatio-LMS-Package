@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "e2f5a180-3d3f-47c2-a381-65f647515f31",
+    "Name": "CaseCourseStudentStatus",
+    "ModifiedOnUtc": "\/Date(1653467967000)\/",
+    "ManagerName": "DcmSchemaManager",
+    "Caption": "Course Student Status",
+    "DependsOn": []
+  }
+}

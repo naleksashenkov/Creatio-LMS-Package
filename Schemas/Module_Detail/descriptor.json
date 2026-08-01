@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "790d4e58-5d14-43dc-8a43-31261e4a40b3",
+    "Name": "Module_Detail",
+    "ModifiedOnUtc": "\/Date(1653383641000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Modules detail",
+    "DependsOn": []
+  }
+}

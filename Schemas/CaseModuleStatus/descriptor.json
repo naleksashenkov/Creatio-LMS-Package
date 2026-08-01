@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "b8869d8e-6c22-4f1b-a9de-5cd3232e4768",
+    "Name": "CaseModuleStatus",
+    "ModifiedOnUtc": "\/Date(1653385022000)\/",
+    "ManagerName": "DcmSchemaManager",
+    "Caption": "Module Status",
+    "DependsOn": []
+  }
+}

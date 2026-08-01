@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "033582be-dc72-489a-a581-119eceea9ed7",
+    "Name": "TestCategory",
+    "ModifiedOnUtc": "\/Date(1653549370000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Test Category",
+    "DependsOn": []
+  }
+}

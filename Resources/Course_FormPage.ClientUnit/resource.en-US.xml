@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Courses form page" />
+			<Item Name="LocalizableStrings.ActionDashboard_aiimjs1_title.Value" Value="Панель действий" />
+			<Item Name="LocalizableStrings.ActionDashboard_fehwucz_title.Value" Value="Панель действий" />
+			<Item Name="LocalizableStrings.ActionDashboard_wuvr5j1_title.Value" Value="Панель действий" />
+			<Item Name="LocalizableStrings.Button_0979gyt_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_0ncdout_caption.Value" Value="Delete Course" />
+			<Item Name="LocalizableStrings.Button_0xu3aut_caption.Value" Value="Management panel" />
+			<Item Name="LocalizableStrings.Button_1zwwyv9_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_2v14puc_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_44014hx_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_5qwg9tv_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_6agghtk_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_73nexc6_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_7nrgqru_caption.Value" Value="Add Student" />
+			<Item Name="LocalizableStrings.Button_bc97cet_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_c20x3dv_caption.Value" Value="Add test" />
+			<Item Name="LocalizableStrings.Button_d1cy2k5_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_dhv6che_caption.Value" Value="ADD TEST" />
+			<Item Name="LocalizableStrings.Button_e5i06wd_caption.Value" Value="Cancel" />
+			<Item Name="LocalizableStrings.Button_f7ez1k4_caption.Value" Value="Deactivate Course" />
+			<Item Name="LocalizableStrings.Button_fcwznxt_caption.Value" Value="Send to Email Student" />
+			<Item Name="LocalizableStrings.Button_fgm6bjc_caption.Value" Value="Add File" />
+			<Item Name="LocalizableStrings.Button_fk9rx11_caption.Value" Value="Add module" />
+			<Item Name="LocalizableStrings.Button_gahepld_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_iu0333o_caption.Value" Value="Add module" />
+			<Item Name="LocalizableStrings.Button_of0dwww_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_p297z1n_caption.Value" Value="Copy Course" />
+			<Item Name="LocalizableStrings.Button_s84sxdw_caption.Value" Value="Start course for the audience" />
+			<Item Name="LocalizableStrings.Button_sdktyi0_caption.Value" Value="Start course for the audience" />
+			<Item Name="LocalizableStrings.Button_siav3ln_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_snkvl2n_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_tzws8x3_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_v17u5km_caption.Value" Value="Add selected" />
+			<Item Name="LocalizableStrings.Button_wjantch_caption.Value" Value="Start course" />
+			<Item Name="LocalizableStrings.CancelButton_caption.Value" Value="Cancel" />
+			<Item Name="LocalizableStrings.ComboBox_xjw4nso_ariaLabel.Value" Value="Выпадающий список" />
+			<Item Name="LocalizableStrings.ComboBox_xjw4nso_label.Value" Value="Выпадающий список" />
+			<Item Name="LocalizableStrings.ExpansionPanel_htk3ogd_title.Value" Value="Course Settings" />
+			<Item Name="LocalizableStrings.ExpansionPanel_icbuxvp_title.Value" Value="Notifications Settings" />
+			<Item Name="LocalizableStrings.ExpansionPanel_jmszp47_title.Value" Value="Шаблон списка" />
+			<Item Name="LocalizableStrings.ExpansionPanel_ldlzqlw_title.Value" Value="Группа" />
+			<Item Name="LocalizableStrings.ExpansionPanel_prl8s2f_title.Value" Value="Группа" />
+			<Item Name="LocalizableStrings.ExpansionPanel_th28996_title.Value" Value="Группа" />
+			<Item Name="LocalizableStrings.ExpansionPanel_yfp3b79_title.Value" Value="Course Settings" />
+			<Item Name="LocalizableStrings.ExpansionPanel_ymf8ggr_title.Value" Value="Группа" />
+			<Item Name="LocalizableStrings.FolderTree_e939ev2_caption.Value" Value="Группы" />
+			<Item Name="LocalizableStrings.FolderTreeActions_7w7kddi_caption.Value" Value="Меню управление группами" />
+			<Item Name="LocalizableStrings.Input_jx74lql_label.Value" Value="Текст" />
+			<Item Name="LocalizableStrings.Label_666lb4u_caption.Value" Value="Надпись" />
+			<Item Name="LocalizableStrings.Label_cy0fxis_caption.Value" Value="Course Audience" />
+			<Item Name="LocalizableStrings.Label_ev7lywj_caption.Value" Value="Course Settings" />
+			<Item Name="LocalizableStrings.Label_f9z0kp6_caption.Value" Value="Надпись" />
+			<Item Name="LocalizableStrings.Label_g32ilwq_caption.Value" Value="Course Settings" />
+			<Item Name="LocalizableStrings.Label_het9yi7_caption.Value" Value="Modules and Tests" />
+			<Item Name="LocalizableStrings.Label_i14vggw_caption.Value" Value="Notification Settings" />
+			<Item Name="LocalizableStrings.Label_mm82m73_caption.Value" Value="Control Panel" />
+			<Item Name="LocalizableStrings.Label_nxm8hgp_caption.Value" Value="Надпись" />
+			<Item Name="LocalizableStrings.Label_wfiedsk_caption.Value" Value="Modules and Tests" />
+			<Item Name="LocalizableStrings.Label_x976or1_caption.Value" Value="Notification Settings" />
+			<Item Name="LocalizableStrings.SaveButton_caption.Value" Value="Save" />
+			<Item Name="LocalizableStrings.TabContainer_4d17059ec6cd4e61d3af2211bf9a8450_caption.Value" Value="Вкладка 1" />
+			<Item Name="LocalizableStrings.TabContainer_7017f76451a6fd12fae2cb29b09f0b79_caption.Value" Value="audience" />
+			<Item Name="LocalizableStrings.TabContainer_e6c44bd5172831ae6010e37ee2e5d2f2_caption.Value" Value="Вкладка 2" />
+			<Item Name="LocalizableStrings.TabContainer_f3479c353de91e7cba57823239de26ed_caption.Value" Value="modules" />
+			<Item Name="LocalizableStrings.TabContainer_l40vtp3_caption.Value" Value="Files" />
+		</Items>
+	</Group>
+</Resources>

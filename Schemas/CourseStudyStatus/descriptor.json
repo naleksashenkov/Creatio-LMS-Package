@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "4a056436-58aa-4890-8057-67ed575073ae",
+    "Name": "CourseStudyStatus",
+    "ModifiedOnUtc": "\/Date(1654277186000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Course study status",
+    "DependsOn": []
+  }
+}

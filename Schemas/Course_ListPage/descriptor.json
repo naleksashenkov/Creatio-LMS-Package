@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "d1d31407-b430-4990-a1e8-6a9d183f322b",
+    "Name": "Course_ListPage",
+    "ModifiedOnUtc": "\/Date(1655191737000)\/",
+    "Parent": {
+      "UId": "a5678241-e5e0-f691-b825-84b6039d5fa2",
+      "Name": "BaseGridSectionTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Страница с реестром Courses"
+  }
+}

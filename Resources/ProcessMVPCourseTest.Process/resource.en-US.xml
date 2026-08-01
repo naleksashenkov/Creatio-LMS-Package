@@ -1,0 +1,298 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.UserQuestionUserTask1.Caption" Value="1 Question" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ActivityCategory.DisplayValue" Value="f51c4643-58e6-df11-971b-001d60e938c6" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Caption" Value="Options" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.DisplayValue" Value="{&quot;$type&quot;:&quot;Terrasoft.Core.Process.LocalizableParameterValuesList, Terrasoft.Core&quot;,&quot;$values&quot;:[{&quot;ItemUId&quot;:&quot;7dfe31e6-fc06-4405-b46c-09838707847e&quot;,&quot;Id&quot;:{&quot;value&quot;:&quot;668bc7cf-a267-4621-bb70-3f56be3b3227&quot;},&quot;Name&quot;:{&quot;value&quot;:&quot;Decision0&quot;},&quot;Caption&quot;:{&quot;isLczValue&quot;:true,&quot;value&quot;:&quot;Commerce&quot;},&quot;DefChecked&quot;:{&quot;value&quot;:&quot;False&quot;}},{&quot;ItemUId&quot;:&quot;c161b2a8-32b9-4cf4-8bf3-c363565f597d&quot;,&quot;Id&quot;:{&quot;value&quot;:&quot;85c805c5-2bc2-4bc0-85d0-2ac94db5e12b&quot;},&quot;Name&quot;:{&quot;value&quot;:&quot;Decision1&quot;},&quot;Caption&quot;:{&quot;isLczValue&quot;:true,&quot;value&quot;:&quot;Team&quot;},&quot;DefChecked&quot;:{&quot;value&quot;:&quot;False&quot;}},{&quot;ItemUId&quot;:&quot;64077743-43fb-498d-8146-269fe350eae6&quot;,&quot;Id&quot;:{&quot;value&quot;:&quot;c3c49e92-1b16-44bc-8efc-3ea7b45a5c2e&quot;},&quot;Name&quot;:{&quot;value&quot;:&quot;Decision2&quot;},&quot;Caption&quot;:{&quot;isLczValue&quot;:true,&quot;value&quot;:&quot;Enterprise&quot;},&quot;DefChecked&quot;:{&quot;value&quot;:&quot;False&quot;}}]}" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.64077743-43fb-498d-8146-269fe350eae6.Caption" Value="Enterprise" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.7dfe31e6-fc06-4405-b46c-09838707847e.Caption" Value="Commerce" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.BranchingDecisions.Value.c161b2a8-32b9-4cf4-8bf3-c363565f597d.Caption" Value="Team" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Case.Caption" Value="Case" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Change.Caption" Value="Change" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.CreateActivity.Caption" Value="Create activity" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.CreateActivity.DisplayValue" Value="false" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.DecisionMode.Caption" Value="Dialog mode" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.DecisionMode.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Document.Caption" Value="Document" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Duration.DisplayValue" Value="5" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Event.Caption" Value="Event" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Course.Caption" Value="Courses" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Module.Caption" Value="Modules" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Test.Caption" Value="Tests" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Incident.Caption" Value="Case" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.IsDecisionRequired.Caption" Value="At least one option must be selected" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.IsDecisionRequired.DisplayValue" Value="true" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Listing.Caption" Value="Listing" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Order.Caption" Value="Order" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.OwnerId.DisplayValue" Value="[#Системная переменная.Контакт текущего пользователя#]" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Project.Caption" Value="Project" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Property.Caption" Value="Property" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Caption" Value="Question" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.DisplayValue" Value="Which Sales Creatio configuration is the best for large companies with omnichannel sales?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Question.Value" Value="Which Sales Creatio configuration is the best for large companies with omnichannel sales?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.DisplayValue" Value="Which Sales Creatio configuration is the best for large companies with omnichannel sales?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Recommendation.Value" Value="Which Sales Creatio configuration is the best for large companies with omnichannel sales?" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Release.Caption" Value="Release" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ResultDecisions.Caption" Value="Selected answers" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.RoleId.Caption" Value="Роль" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ShowExecutionPage.DisplayValue" Value="true" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask1.Parameters.WindowCaption.Caption" Value="Window header" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Caption" Value="4 Question" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.ActivityCategory.DisplayValue" Value="f51c4643-58e6-df11-971b-001d60e938c6" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.BranchingDecisions.Caption" Value="Options" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.BranchingDecisions.Value.125f340e-5112-4727-b306-f681e3ef6a23.Caption" Value="Fixed need of a contact or counterparty for our goods or services" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.BranchingDecisions.Value.3abfc0ec-4d11-4b93-b2e3-0d7841f05287.Caption" Value="Fixed need of a contact or counterparty to provide our company with their goods or services" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.BranchingDecisions.Value.53fefc0b-0a0a-4864-a4d8-8062d621cc27.Caption" Value="Information about the counterparty, which is a potential client of the company" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.BranchingDecisions.Value.667c5f16-0cff-4779-8187-ef3202425090.Caption" Value="Contacting our company through different communication channels" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Case.Caption" Value="Case" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Change.Caption" Value="Change" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.CreateActivity.Caption" Value="Create activity" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.CreateActivity.DisplayValue" Value="false" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.DecisionMode.Caption" Value="Dialog mode" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.DecisionMode.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Document.Caption" Value="Document" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Duration.DisplayValue" Value="5" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Event.Caption" Value="Event" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Course.Caption" Value="Courses" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Module.Caption" Value="Modules" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Test.Caption" Value="Tests" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Incident.Caption" Value="Case" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.IsDecisionRequired.Caption" Value="At least one option must be selected" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.IsDecisionRequired.DisplayValue" Value="true" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Listing.Caption" Value="Listing" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Order.Caption" Value="Order" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.OwnerId.DisplayValue" Value="[#Системная переменная.Контакт текущего пользователя#]" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Project.Caption" Value="Project" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Property.Caption" Value="Property" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Question.Caption" Value="Question" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Question.DisplayValue" Value="What is a lead?" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Question.Value" Value="What is a lead?" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Recommendation.DisplayValue" Value="What is a lead?" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Recommendation.Value" Value="What is a lead?" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Release.Caption" Value="Release" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.ResultDecisions.Caption" Value="Selected answers" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.RoleId.Caption" Value="Роль" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.ShowExecutionPage.DisplayValue" Value="true" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask3.Parameters.WindowCaption.Caption" Value="Window header" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Caption" Value="3 Question" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.ActivityCategory.DisplayValue" Value="f51c4643-58e6-df11-971b-001d60e938c6" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.BranchingDecisions.Caption" Value="Options" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.BranchingDecisions.Value.2a9d1c32-b949-42cc-9c1f-4df77e79c1ba.Caption" Value="To create and administer a client base" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.BranchingDecisions.Value.380caf83-e62d-459b-862f-0905f0c9062f.Caption" Value="To set up a product catalog" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.BranchingDecisions.Value.ab93e34f-a916-4d22-9a8d-cfe5c3df434f.Caption" Value="To nurture leads — from the first fact of interest to transfer to sale" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Case.Caption" Value="Case" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Change.Caption" Value="Change" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.CreateActivity.Caption" Value="Create activity" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.CreateActivity.DisplayValue" Value="false" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.DecisionMode.Caption" Value="Dialog mode" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.DecisionMode.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Document.Caption" Value="Document" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Duration.DisplayValue" Value="5" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Event.Caption" Value="Event" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Course.Caption" Value="Courses" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Module.Caption" Value="Modules" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Test.Caption" Value="Tests" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Incident.Caption" Value="Case" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.IsDecisionRequired.Caption" Value="At least one option must be selected" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.IsDecisionRequired.DisplayValue" Value="true" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Listing.Caption" Value="Listing" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Order.Caption" Value="Order" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.OwnerId.DisplayValue" Value="[#Системная переменная.Контакт текущего пользователя#]" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Project.Caption" Value="Project" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Property.Caption" Value="Property" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Question.Caption" Value="Question" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Question.DisplayValue" Value="&quot;What is the purpose of the &quot;Leads&quot; section in Creatio?&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Question.Value" Value="&quot;What is the purpose of the &quot;Leads&quot; section in Creatio?&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Recommendation.DisplayValue" Value="&quot;What is the purpose of the &quot;Leads&quot; section in Creatio?&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Recommendation.Value" Value="&quot;What is the purpose of the &quot;Leads&quot; section in Creatio?&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Release.Caption" Value="Release" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.ResultDecisions.Caption" Value="Selected answers" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.RoleId.Caption" Value="Роль" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.ShowExecutionPage.DisplayValue" Value="true" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask6.Parameters.WindowCaption.Caption" Value="Window header" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Caption" Value="2 Question" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.ActivityCategory.DisplayValue" Value="f51c4643-58e6-df11-971b-001d60e938c6" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.BranchingDecisions.Caption" Value="Options" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.BranchingDecisions.Value.0879961a-d43e-47b2-a7a1-84188131e5c8.Caption" Value="Groups" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.BranchingDecisions.Value.0b67b78e-3042-4972-be9d-8df141cefa91.Caption" Value="Finding and merging duplcates" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.BranchingDecisions.Value.348d02ec-03fa-4c89-9e52-2c026ed201d7.Caption" Value="Setting column" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Case.Caption" Value="Case" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Change.Caption" Value="Change" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.ConfItem.Caption" Value="Configuration item" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.CreateActivity.Caption" Value="Create activity" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.CreateActivity.DisplayValue" Value="false" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.DecisionMode.Caption" Value="Dialog mode" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.DecisionMode.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Document.Caption" Value="Document" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Duration.DisplayValue" Value="5" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Event.Caption" Value="Event" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Course.Caption" Value="Courses" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Module.Caption" Value="Modules" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Test.Caption" Value="Tests" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Incident.Caption" Value="Case" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.IsDecisionRequired.Caption" Value="At least one option must be selected" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.IsDecisionRequired.DisplayValue" Value="true" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Listing.Caption" Value="Listing" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Order.Caption" Value="Order" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.OwnerId.DisplayValue" Value="[#Системная переменная.Контакт текущего пользователя#]" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Project.Caption" Value="Project" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Property.Caption" Value="Property" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Question.Caption" Value="Question" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Question.DisplayValue" Value="&quot;What customer base segmentation tools are implemented in Sales Creatio? Select all correct answers.&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Question.Value" Value="&quot;What customer base segmentation tools are implemented in Sales Creatio? Select all correct answers.&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Recommendation.DisplayValue" Value="&quot;What customer base segmentation tools are implemented in Sales Creatio? Select all correct answers.&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Recommendation.Value" Value="&quot;What customer base segmentation tools are implemented in Sales Creatio? Select all correct answers.&quot;" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Release.Caption" Value="Release" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.ResultDecisions.Caption" Value="Selected answers" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.RoleId.Caption" Value="Роль" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.ShowExecutionPage.DisplayValue" Value="true" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.UserQuestionUserTask8.Parameters.WindowCaption.Caption" Value="Window header" />
+			<Item Name="Caption" Value="Course Tests (MVP)" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Заголовок экземпляра процесса" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Название процесса#]" />
+		</Items>
+	</Group>
+</Resources>

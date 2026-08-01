@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "dfcfbe8a-937d-4bb0-b38d-b0b8fd416c43",
+    "Name": "ModuleStatus",
+    "ModifiedOnUtc": "\/Date(1653384135000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Module Status",
+    "DependsOn": []
+  }
+}

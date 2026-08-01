@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="My courses" />
+			<Item Name="Columns.AverageGrade.Caption" Value="Average course grade" />
+			<Item Name="Columns.AverageGrade.Description" Value="Average grade calculated from all modules of the course " />
+			<Item Name="Columns.AverageTimeSpent.Caption" Value="Average course time per module" />
+			<Item Name="Columns.AverageTimeSpent.Description" Value="Average time spent for the each module in minutes" />
+			<Item Name="Columns.Contact.Caption" Value="Contact" />
+			<Item Name="Columns.Course.Caption" Value="Course" />
+			<Item Name="Columns.CourseCompletion.Caption" Value="Course Completion, %" />
+			<Item Name="Columns.CourseDeadlineDate.Caption" Value="Deadline date" />
+			<Item Name="Columns.CourseStartDate.Caption" Value="Date of starting a course" />
+			<Item Name="Columns.CourseStudyStatus.Caption" Value="Course study status" />
+			<Item Name="Columns.CurrentModule.Caption" Value="Current module" />
+			<Item Name="Columns.ModulesCount.Caption" Value="Course`s modules count" />
+			<Item Name="Columns.ModulesFinished.Caption" Value="Modules Finished" />
+			<Item Name="Columns.ModulesRemain.Caption" Value="Modules Remain" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+		</Items>
+	</Group>
+</Resources>

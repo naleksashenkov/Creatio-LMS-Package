@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6c8c00db-117d-449f-9e82-40942e7f4b8c",
+    "Name": "Test_ListPage",
+    "ModifiedOnUtc": "\/Date(1653548236000)\/",
+    "Parent": {
+      "UId": "a5678241-e5e0-f691-b825-84b6039d5fa2",
+      "Name": "BaseGridSectionTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Tests list page",
+    "DependsOn": []
+  }
+}

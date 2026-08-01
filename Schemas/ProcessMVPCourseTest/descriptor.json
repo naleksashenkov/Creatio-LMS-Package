@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "f57872ed-7f5c-4f62-848d-e00f638f8441",
+    "Name": "ProcessMVPCourseTest",
+    "ModifiedOnUtc": "\/Date(1653557159000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Course Tests (MVP)",
+    "DependsOn": []
+  }
+}

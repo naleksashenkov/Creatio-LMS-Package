@@ -1,0 +1,10 @@
+= MetaData.Schema.UId "dbe19eb3-5711-45ca-9925-c9a3a7f8ee97"
+= MetaData.Schema.A2 "EducationMaterial_ListPage"
+= MetaData.Schema.A5 "6f71e54c-1960-40c9-94f6-073fd67699ab"
+= MetaData.Schema.B6 "5cf464e8-8078-48dc-ea7e-244896d46205"
+= MetaData.Schema.HD1 "a5678241-e5e0-f691-b825-84b6039d5fa2"
++ MetaData.Schema.HD2 "null"
++ MetaData.Schema.HD9 "null"
++ MetaData.Schema.HD10 "null"
+- MetaData.Schema.B7
++ MetaData.Schema.B7 false

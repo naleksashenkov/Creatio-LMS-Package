@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "96316271-7e4c-4c1d-806a-af44f8aff1d0",
+    "Name": "Course_Detail",
+    "ModifiedOnUtc": "\/Date(1653381820000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Courses detail",
+    "DependsOn": []
+  }
+}

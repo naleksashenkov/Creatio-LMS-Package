@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Course Audience" />
+			<Item Name="Columns.Course.Caption" Value="Course" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Studi.Caption" Value="Student" />
+			<Item Name="EventsProcessSchema.Caption" Value="Бизнес-процесс" />
+		</Items>
+	</Group>
+</Resources>

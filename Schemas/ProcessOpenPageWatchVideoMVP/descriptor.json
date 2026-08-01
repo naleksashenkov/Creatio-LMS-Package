@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "c4637f56-6b1b-4fb6-842b-e28f8de8ccf3",
+    "Name": "ProcessOpenPageWatchVideoMVP",
+    "ModifiedOnUtc": "\/Date(1653478374000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Open Page \"Watch Video\"",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "518fa898-3297-4d7b-b2ae-3fc82270b664",
+    "Name": "CourseAudiencePage",
+    "ModifiedOnUtc": "\/Date(1653480153000)\/",
+    "Parent": {
+      "UId": "d3cc497c-f286-4f13-99c1-751c468733c0",
+      "Name": "BasePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Карточка схемы: \"Course Audience\"",
+    "DependsOn": []
+  }
+}

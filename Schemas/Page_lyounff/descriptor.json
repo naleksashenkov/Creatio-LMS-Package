@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "abb7b499-f06c-4dd6-b6d0-f0afef5560ac",
+    "Name": "Page_lyounff",
+    "ModifiedOnUtc": "\/Date(1655194467000)\/",
+    "Parent": {
+      "UId": "05477cbd-1ca8-4658-b427-971fc58bbc08",
+      "Name": "PageWithTabsTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Course Management Panel"
+  }
+}

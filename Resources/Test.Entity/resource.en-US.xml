@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Tests" />
+			<Item Name="Columns.Active.Caption" Value="Active" />
+			<Item Name="Columns.Answers.Caption" Value="Answers" />
+			<Item Name="Columns.Category.Caption" Value="Category" />
+			<Item Name="Columns.Course.Caption" Value="Course" />
+			<Item Name="Columns.Diff.Caption" Value="Difficulty of Passing" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Question.Caption" Value="Questions" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+			<Item Name="Columns.Type.Caption" Value="Type" />
+		</Items>
+	</Group>
+</Resources>

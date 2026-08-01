@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Module of my course" />
+			<Item Name="Columns.Grade.Caption" Value="Module`s grade" />
+			<Item Name="Columns.IsActive.Caption" Value="Is module active " />
+			<Item Name="Columns.IsActive.Description" Value="Indicates is module current or not" />
+			<Item Name="Columns.IsModulePassed.Caption" Value="Is module passed" />
+			<Item Name="Columns.Module.Caption" Value="My course`s module" />
+			<Item Name="Columns.MyCourse.Caption" Value="My course" />
+			<Item Name="Columns.SpentTime.Caption" Value="Time spent for the module in minutes" />
+			<Item Name="EventsProcessSchema.Caption" Value="Бизнес-процесс" />
+		</Items>
+	</Group>
+</Resources>

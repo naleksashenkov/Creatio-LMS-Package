@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "8fc84fbd-4874-4dd9-a377-f2b9a3e556e3",
+    "Name": "TestQuestion",
+    "ModifiedOnUtc": "\/Date(1653554860000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Detail schema: \"Test Question\"",
+    "DependsOn": []
+  }
+}

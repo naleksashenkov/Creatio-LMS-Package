@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.Course.Caption" Value="Courses" />
+			<Item Name="Columns.Module.Caption" Value="Modules" />
+			<Item Name="Columns.Test.Caption" Value="Tests" />
+			<Item Name="Columns.MyCourses.Caption" Value="My courses" />
+		</Items>
+	</Group>
+</Resources>

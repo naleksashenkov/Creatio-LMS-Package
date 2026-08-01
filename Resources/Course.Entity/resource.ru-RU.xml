@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Courses" />
+			<Item Name="Columns.CreatedBy.Caption" Value="Author" />
+			<Item Name="Columns.CreatedOn.Caption" Value="Date" />
+			<Item Name="Columns.CaseStart.Caption" Value="Case Start Condition Course" />
+			<Item Name="Columns.CourseCompletion.Caption" Value="Course Completion, %" />
+			<Item Name="Columns.CurrentModule.Caption" Value="Current Module" />
+			<Item Name="Columns.DateStart.Caption" Value="Started Date" />
+			<Item Name="Columns.Deadline.Caption" Value="Deadline" />
+			<Item Name="Columns.Grade.Caption" Value="Grade" />
+			<Item Name="Columns.GradeType.Caption" Value="Grade Type" />
+			<Item Name="Columns.MaterialsEducation.Caption" Value="Materials Education" />
+			<Item Name="Columns.Module.Caption" Value="Module" />
+			<Item Name="Columns.ModulesFinished.Caption" Value="Modules Finished" />
+			<Item Name="Columns.ModulesRemain.Caption" Value="Modules Remain" />
+			<Item Name="Columns.Name.Caption" Value="Title Course" />
+			<Item Name="Columns.NotiStudent.Caption" Value="Student Notification" />
+			<Item Name="Columns.NotiSupervisor.Caption" Value="Supervisor Notification" />
+			<Item Name="Columns.Status.Caption" Value="Course Status" />
+			<Item Name="Columns.StudentName.Caption" Value="Student Name" />
+			<Item Name="Columns.Test.Caption" Value="Test" />
+			<Item Name="Columns.TimePassing.Caption" Value="Time Passing" />
+			<Item Name="Columns.TitleCourse.Caption" Value="Title Course" />
+			<Item Name="Columns.Type.Caption" Value="Course Type" />
+		</Items>
+	</Group>
+</Resources>

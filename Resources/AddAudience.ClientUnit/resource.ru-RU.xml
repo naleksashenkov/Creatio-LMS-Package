@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Add Audience" />
+			<Item Name="LocalizableStrings.CourseAudienceDetail12219e3eDetailCaptionOnPage.Value" Value="Course Audience" />
+			<Item Name="LocalizableStrings.NewTab1Caption.Value" Value="Audience" />
+			<Item Name="Parameters.7b0c4669-7dec-48a2-a391-9729d8f6097b.Caption" Value="Add Date" />
+			<Item Name="Parameters.7ceec3ad-adee-4892-8936-81072b05abbe.Caption" Value="Course" />
+			<Item Name="Parameters.c49bd85e-159a-49ee-b10a-3c3bca63d7d5.Value.c4841740-ff8c-406f-8626-1c78f78608bf.Caption" Value="Закрыть" />
+			<Item Name="Parameters.c49bd85e-159a-49ee-b10a-3c3bca63d7d5.Value.f073e66a-36ec-47d7-9c6a-e5952dbf05a3.Caption" Value="Сохранить" />
+		</Items>
+	</Group>
+</Resources>

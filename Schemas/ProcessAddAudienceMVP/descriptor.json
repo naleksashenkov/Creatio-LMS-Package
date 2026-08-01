@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "75137bd9-cc44-47da-ae4a-2897b17bbd1f",
+    "Name": "ProcessAddAudienceMVP",
+    "ModifiedOnUtc": "\/Date(1653480576000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Add Audience",
+    "DependsOn": []
+  }
+}

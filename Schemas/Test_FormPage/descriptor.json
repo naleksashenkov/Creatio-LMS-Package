@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "c14dc373-33c5-4b55-b393-bf21169e1ca4",
+    "Name": "Test_FormPage",
+    "ModifiedOnUtc": "\/Date(1655296096000)\/",
+    "Parent": {
+      "UId": "0f8eb896-7b62-4dfa-bd55-a414f50932a7",
+      "Name": "PageWithLeftAreaTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Tests form page"
+  }
+}

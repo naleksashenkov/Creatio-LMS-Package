@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "92ffc75e-4dfc-4ee6-a8c9-9e63a3dd9d32",
+    "Name": "ProcessAddFilesInCourse",
+    "ModifiedOnUtc": "\/Date(1653390009000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Adding Files to a Course",
+    "DependsOn": []
+  }
+}

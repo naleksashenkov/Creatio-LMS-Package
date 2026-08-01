@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Detail schema: &quot;Test Answers&quot;" />
+			<Item Name="Columns.CreatedBy.Caption" Value="Author" />
+			<Item Name="Columns.CreatedOn.Caption" Value="Date Created" />
+			<Item Name="Columns.Name.Caption" Value="Title" />
+			<Item Name="Columns.Question.Caption" Value="Question" />
+			<Item Name="Columns.Test.Caption" Value="Test" />
+			<Item Name="Columns.True.Caption" Value="True" />
+		</Items>
+	</Group>
+</Resources>

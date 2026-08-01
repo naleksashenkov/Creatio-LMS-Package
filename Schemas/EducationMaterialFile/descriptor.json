@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a5296646-d893-41e9-a103-29e309fb2ebc",
+    "Name": "EducationMaterialFile",
+    "ModifiedOnUtc": "\/Date(1654243450000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Object",
+    "DependsOn": []
+  }
+}

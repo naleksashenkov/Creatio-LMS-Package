@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Materials for Education form page" />
+			<Item Name="LocalizableStrings.Button_0a14xor_caption.Value" Value="Delete Material" />
+			<Item Name="LocalizableStrings.Button_cdi2n1v_caption.Value" Value="Upload Video" />
+			<Item Name="LocalizableStrings.Button_ezhe5ys_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_lp7k7c4_caption.Value" Value="Copy Material" />
+			<Item Name="LocalizableStrings.Button_qlnee0j_caption.Value" Value="Recommend Material" />
+			<Item Name="LocalizableStrings.Button_sis0x0n_caption.Value" Value="Кнопка" />
+			<Item Name="LocalizableStrings.Button_t2c0yn0_caption.Value" Value="Upload file" />
+			<Item Name="LocalizableStrings.Button_v1yj2na_caption.Value" Value="Deactivate Material" />
+			<Item Name="LocalizableStrings.CancelButton_caption.Value" Value="Cancel" />
+			<Item Name="LocalizableStrings.ExpansionPanel_9l58d99_title.Value" Value="Группа" />
+			<Item Name="LocalizableStrings.ExpansionPanel_m7u6d16_title.Value" Value="Main Information" />
+			<Item Name="LocalizableStrings.Label_0rx9f8r_caption.Value" Value="Material Settings" />
+			<Item Name="LocalizableStrings.Label_6h5ohcj_caption.Value" Value="Add Text" />
+			<Item Name="LocalizableStrings.Label_onjlev3_caption.Value" Value="Video Player" />
+			<Item Name="LocalizableStrings.Label_wtwx0vi_caption.Value" Value="Add Files" />
+			<Item Name="LocalizableStrings.ManageFilesButton_caption.Value" Value="Manage files" />
+			<Item Name="LocalizableStrings.SaveButton_caption.Value" Value="Save" />
+			<Item Name="LocalizableStrings.TabContainer_28o8w26_caption.Value" Value="Files" />
+			<Item Name="LocalizableStrings.TabContainer_29919784293b5d8c2d5bb582072ff001_caption.Value" Value="Video" />
+			<Item Name="LocalizableStrings.TabContainer_6e7c8ed24b7f09717e2e443aeb03dc8a_caption.Value" Value="text" />
+			<Item Name="LocalizableStrings.TabContainer_v5wix5p_caption.Value" Value="Новая вкладка" />
+			<Item Name="LocalizableStrings.UploadFileButton_caption.Value" Value="Manage files" />
+		</Items>
+	</Group>
+</Resources>

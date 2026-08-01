@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "418d64f0-a584-40b7-8f3b-b2d784c6717a",
+    "Name": "MyCourses",
+    "ModifiedOnUtc": "\/Date(1655410456000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "My courses"
+  }
+}

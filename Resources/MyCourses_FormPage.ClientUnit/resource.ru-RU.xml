@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Страница записи Мои курсы" />
+			<Item Name="LocalizableStrings.Button_97sz8qd_caption.Value" Value="Continue" />
+			<Item Name="LocalizableStrings.Button_ejx7zc9_caption.Value" Value="Exit" />
+			<Item Name="LocalizableStrings.Button_m3h9ang_caption.Value" Value="Start over" />
+			<Item Name="LocalizableStrings.Button_ugh0e6y_caption.Value" Value="Start test" />
+			<Item Name="LocalizableStrings.CancelButton_caption.Value" Value="Отмена" />
+			<Item Name="LocalizableStrings.ComboBox_1bhqteo_label.Value" Value="Current module" />
+			<Item Name="LocalizableStrings.ComboBox_1z2lkhr_label.Value" Value="Me" />
+			<Item Name="LocalizableStrings.ComboBox_4szyjsy_ariaLabel.Value" Value="Выпадающий список" />
+			<Item Name="LocalizableStrings.ComboBox_4szyjsy_label.Value" Value="Выпадающий список" />
+			<Item Name="LocalizableStrings.ComboBox_77eg0lm_ariaLabel.Value" Value="Выпадающий список" />
+			<Item Name="LocalizableStrings.ComboBox_77eg0lm_label.Value" Value="Current module" />
+			<Item Name="LocalizableStrings.ComboBox_jr61pum_ariaLabel.Value" Value="Выпадающий список" />
+			<Item Name="LocalizableStrings.ComboBox_jr61pum_label.Value" Value="Student name" />
+			<Item Name="LocalizableStrings.ComboBox_mb9ywf7_ariaLabel.Value" Value="Выпадающий список" />
+			<Item Name="LocalizableStrings.ComboBox_mb9ywf7_label.Value" Value="Выпадающий список" />
+			<Item Name="LocalizableStrings.ComboBox_yzpuws9_ariaLabel.Value" Value="Выпадающий список" />
+			<Item Name="LocalizableStrings.ComboBox_yzpuws9_label.Value" Value="Course type" />
+			<Item Name="LocalizableStrings.DateTimePicker_m809cc0_label.Value" Value="Дата/Время" />
+			<Item Name="LocalizableStrings.ExpansionPanel_2hf3i5x_title.Value" Value="Main Information" />
+			<Item Name="LocalizableStrings.ExpansionPanel_a370ucs_title.Value" Value="Passing the Current Module" />
+			<Item Name="LocalizableStrings.ExpansionPanel_coky4n5_title.Value" Value="Current Stats" />
+			<Item Name="LocalizableStrings.ExpansionPanel_ense0yi_title.Value" Value="Modules" />
+			<Item Name="LocalizableStrings.IndicatorWidget_4addoa6_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_4addoa6_title.Value" Value="Not Passed" />
+			<Item Name="LocalizableStrings.IndicatorWidget_7y4udr6_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_7y4udr6_title.Value" Value="Average Grade Per Module" />
+			<Item Name="LocalizableStrings.IndicatorWidget_8yhpiw5_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_8yhpiw5_title.Value" Value="Average Time Per Module" />
+			<Item Name="LocalizableStrings.IndicatorWidget_ck027es_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_ck027es_title.Value" Value="Not Passed" />
+			<Item Name="LocalizableStrings.IndicatorWidget_l7tr16e_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_l7tr16e_title.Value" Value="Module Completed, %" />
+			<Item Name="LocalizableStrings.IndicatorWidget_veb7uee_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_veb7uee_title.Value" Value="Passed" />
+			<Item Name="LocalizableStrings.Input_5hczb6o_label.Value" Value="Course Completion" />
+			<Item Name="LocalizableStrings.Input_e6b59bv_label.Value" Value="Текст" />
+			<Item Name="LocalizableStrings.Input_jt9a4kn_label.Value" Value="Course type" />
+			<Item Name="LocalizableStrings.Input_uwtpizo_label.Value" Value="Student name" />
+			<Item Name="LocalizableStrings.Input_wap9h79_label.Value" Value="Current module" />
+			<Item Name="LocalizableStrings.Input_xtfepmp_label.Value" Value="Title course" />
+			<Item Name="LocalizableStrings.Input_xtfepmp_placeholder.Value" Value="gfdjsgfjgfdhfdkhgf" />
+			<Item Name="LocalizableStrings.Label_3f0f4qo_caption.Value" Value="Надпись" />
+			<Item Name="LocalizableStrings.Label_5jmkmld_caption.Value" Value="Main Information" />
+			<Item Name="LocalizableStrings.Label_8h7vl54_caption.Value" Value="Course Stats" />
+			<Item Name="LocalizableStrings.Label_cyunwvl_caption.Value" Value="Modules Completion" />
+			<Item Name="LocalizableStrings.Label_fm0xuj2_caption.Value" Value="Time Usage Information" />
+			<Item Name="LocalizableStrings.Label_x0ijho9_caption.Value" Value="Current Module" />
+			<Item Name="LocalizableStrings.Label_znybw9e_caption.Value" Value="Current Stats" />
+			<Item Name="LocalizableStrings.SaveButton_caption.Value" Value="Сохранить" />
+			<Item Name="LocalizableStrings.Slider_i3xjc8o_label.Value" Value="Ползунок" />
+		</Items>
+	</Group>
+</Resources>

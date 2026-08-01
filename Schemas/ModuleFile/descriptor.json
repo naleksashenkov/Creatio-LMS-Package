@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "3df87160-e6db-4ed2-92eb-6b928efcc7da",
+    "Name": "ModuleFile",
+    "ModifiedOnUtc": "\/Date(1654243499000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Module file",
+    "DependsOn": []
+  }
+}

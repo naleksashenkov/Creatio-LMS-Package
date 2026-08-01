@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "bd040f9b-3e97-44bb-9582-4c0e3c9529be",
+    "Name": "CaseTestStatus",
+    "ModifiedOnUtc": "\/Date(1653551172000)\/",
+    "ManagerName": "DcmSchemaManager",
+    "Caption": "Test Status",
+    "DependsOn": []
+  }
+}

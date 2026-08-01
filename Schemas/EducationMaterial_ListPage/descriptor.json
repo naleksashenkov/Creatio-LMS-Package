@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "dbe19eb3-5711-45ca-9925-c9a3a7f8ee97",
+    "Name": "EducationMaterial_ListPage",
+    "ModifiedOnUtc": "\/Date(1653385296000)\/",
+    "Parent": {
+      "UId": "a5678241-e5e0-f691-b825-84b6039d5fa2",
+      "Name": "BaseGridSectionTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Materials for Education list page",
+    "DependsOn": []
+  }
+}

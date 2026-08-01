@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1cd06d90-382c-4ccc-a6e5-b42f60ea3fab",
+    "Name": "CourseAudience",
+    "ModifiedOnUtc": "\/Date(1653549883000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Course Audience",
+    "DependsOn": []
+  }
+}

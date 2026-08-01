@@ -1,0 +1,15 @@
+= MetaData.Schema.UId "c10aec1a-db95-486e-8887-254f6926074a"
+= MetaData.Schema.A2 "MyCourses_ListPage"
+= MetaData.Schema.A5 "6f71e54c-1960-40c9-94f6-073fd67699ab"
++ MetaData.Schema.B2 {
+  "UId": "5437277b-d78a-c61d-dc77-df59dbdd2e72",
+  "A2": "AddButton_caption",
+  "A3": "c10aec1a-db95-486e-8887-254f6926074a",
+  "A4": "c10aec1a-db95-486e-8887-254f6926074a",
+  "A5": "3dbcf867-27fe-4c0a-9b27-3568a873e068"
+}
+~ MetaData.Schema.B2 ["5437277b-d78a-c61d-dc77-df59dbdd2e72"]
+= MetaData.Schema.B6 "5cf464e8-8078-48dc-ea7e-244896d46205"
+= MetaData.Schema.HD1 "a5678241-e5e0-f691-b825-84b6039d5fa2"
+- MetaData.Schema.B7
++ MetaData.Schema.B7 false

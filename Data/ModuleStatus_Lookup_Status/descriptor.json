@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "ac96e5ce-3fd7-0a9f-edb5-510d5e59508d",
+    "Name": "ModuleStatus_Lookup_Status",
+    "ModifiedOnUtc": "\/Date(1653384536000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "dfcfbe8a-937d-4bb0-b38d-b0b8fd416c43",
+      "Name": "ModuleStatus"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "736c30a7-c0ec-4fa9-b034-2552b319b633",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "9e53fd7c-dde4-4502-a64c-b9e34148108b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Description",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      }
+    ]
+  }
+}

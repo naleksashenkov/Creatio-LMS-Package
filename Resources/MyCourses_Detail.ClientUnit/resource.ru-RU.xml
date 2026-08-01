@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Деталь Мои курсы" />
+			<Item Name="LocalizableStrings.Caption.Value" Value="App20220603_1618_27" />
+		</Items>
+	</Group>
+</Resources>

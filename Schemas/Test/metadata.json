@@ -1,0 +1,148 @@
+= MetaData.Schema.UId "0c33a04e-ea1d-4841-a719-360ce1c06c41"
+= MetaData.Schema.A2 "Test"
+= MetaData.Schema.A5 "6f71e54c-1960-40c9-94f6-073fd67699ab"
+= MetaData.Schema.B6 "5cf464e8-8078-48dc-ea7e-244896d46205"
+= MetaData.Schema.EG1.UId "35ed072d-b64b-48d9-a321-be185b27409b"
+= MetaData.Schema.EG1.A2 "TestEventsProcess"
+= MetaData.Schema.EG1.A5 "6f71e54c-1960-40c9-94f6-073fd67699ab"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "0.0.0.0"
+= MetaData.Schema.EG1.FJ1 []
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK3 []
+= MetaData.Schema.EG1.BK4 []
++ MetaData.Schema.EG1.Labels []
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D29 "null"
++ MetaData.Schema.D30 "null"
++ MetaData.Schema.D31 "null"
++ MetaData.Schema.D4 "22d97f89-649b-4724-a9ec-8e6b6837fa86"
++ MetaData.Schema.D2 {
+  "UId": "22d97f89-649b-4724-a9ec-8e6b6837fa86",
+  "A2": "Name",
+  "A3": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A4": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A5": "6f71e54c-1960-40c9-94f6-073fd67699ab",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E2": 1,
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "eb6f3dd8-94f9-470f-5457-76904d034e71",
+  "A2": "Category",
+  "A3": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A4": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "033582be-dc72-489a-a581-119eceea9ed7",
+  "E6": true,
+  "E17": "CategoryId",
+  "E18": "CategoryName"
+}
++ MetaData.Schema.D2 {
+  "UId": "de247c94-773d-d962-65de-f08f956df259",
+  "A2": "Course",
+  "A3": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A4": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "E6": true,
+  "E17": "CourseId",
+  "E18": "CourseName"
+}
++ MetaData.Schema.D2 {
+  "UId": "e7a8c199-2837-afa0-0dbb-46b0039fe8e5",
+  "A2": "Active",
+  "A3": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A4": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "94d31400-3fb1-0240-4157-0df50f43554b",
+  "A2": "Diff",
+  "A3": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A4": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "47683f33-2200-414c-982f-ec5903ddd022",
+  "E6": true,
+  "E17": "DiffId",
+  "E18": "DiffName"
+}
++ MetaData.Schema.D2 {
+  "UId": "664117ca-8db7-05f9-0aaf-8aed4fb1719f",
+  "A2": "Type",
+  "A3": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A4": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "d92b36c1-04b1-499a-8058-affeb4beb8a3",
+  "E6": true,
+  "E17": "TypeId",
+  "E18": "TypeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "49afd4fc-ca76-4bc6-63e4-f9eb5ba3d436",
+  "A2": "Status",
+  "A3": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A4": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "a19e8cdc-9de9-48e8-9b80-fb739fef24d8",
+  "E6": true,
+  "E12": {
+    "FB1": 1,
+    "FB2": "ad5b57e8-5dca-4d14-ba99-2c047556ddc3"
+  },
+  "E17": "StatusId",
+  "E18": "StatusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "f1fe1082-8159-4939-862a-c69de4d66756",
+  "A2": "Question",
+  "A3": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A4": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "8fc84fbd-4874-4dd9-a377-f2b9a3e556e3",
+  "E6": true,
+  "E17": "QuestionId",
+  "E18": "QuestionName"
+}
++ MetaData.Schema.D2 {
+  "UId": "df8934ae-373c-ae7a-6ff8-a3b4d240e6c1",
+  "A2": "Answers",
+  "A3": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A4": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "d6966a05-9862-475f-a303-b53f37d10f2d",
+  "E6": true,
+  "E17": "AnswersId",
+  "E18": "AnswersName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","22d97f89-649b-4724-a9ec-8e6b6837fa86","eb6f3dd8-94f9-470f-5457-76904d034e71","de247c94-773d-d962-65de-f08f956df259","e7a8c199-2837-afa0-0dbb-46b0039fe8e5","94d31400-3fb1-0240-4157-0df50f43554b","664117ca-8db7-05f9-0aaf-8aed4fb1719f","49afd4fc-ca76-4bc6-63e4-f9eb5ba3d436","f1fe1082-8159-4939-862a-c69de4d66756","df8934ae-373c-ae7a-6ff8-a3b4d240e6c1"]
+= MetaData.Schema.D20.A2 "TestEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
+- MetaData.Schema.D20.FA4
+- MetaData.Schema.D20.FA5
+- MetaData.Schema.D20.FA6
+- MetaData.Schema.D20.FA7
+- MetaData.Schema.D20.FA11
+- MetaData.Schema.D20.FA12
+- MetaData.Schema.D20.FA15
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

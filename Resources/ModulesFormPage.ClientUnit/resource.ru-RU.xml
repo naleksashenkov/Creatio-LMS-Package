@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Страница записи Modules" />
+			<Item Name="LocalizableStrings.ActionDashboard_ictvmiy_title.Value" Value="Панель действий" />
+			<Item Name="LocalizableStrings.Button_d16ni55_caption.Value" Value="Copy Module" />
+			<Item Name="LocalizableStrings.Button_dh5k34o_caption.Value" Value="Deactivate module" />
+			<Item Name="LocalizableStrings.Button_nd95e1d_caption.Value" Value="Delete Module" />
+			<Item Name="LocalizableStrings.Button_p5lld2a_caption.Value" Value="Upload VIdeo" />
+			<Item Name="LocalizableStrings.Button_rxrxl7d_caption.Value" Value="Upload" />
+			<Item Name="LocalizableStrings.Button_uxu1tg4_caption.Value" Value="Send to email Administrator" />
+			<Item Name="LocalizableStrings.Button_vd8p2kr_caption.Value" Value="Manage Files" />
+			<Item Name="LocalizableStrings.Button_vuldqj6_caption.Value" Value="Watch Video" />
+			<Item Name="LocalizableStrings.CancelButton_caption.Value" Value="Отмена" />
+			<Item Name="LocalizableStrings.ExpansionPanel_x5n21co_title.Value" Value="Module Settings" />
+			<Item Name="LocalizableStrings.Label_1xz3efw_caption.Value" Value="Add Video" />
+			<Item Name="LocalizableStrings.Label_e2ljwtg_caption.Value" Value="Module Settings" />
+			<Item Name="LocalizableStrings.Label_iui5ovf_caption.Value" Value="Add Text" />
+			<Item Name="LocalizableStrings.Label_txvoh8p_caption.Value" Value="Add Files" />
+			<Item Name="LocalizableStrings.Label_ypxroky_caption.Value" Value="Video Player" />
+			<Item Name="LocalizableStrings.SaveButton_caption.Value" Value="Сохранить" />
+			<Item Name="LocalizableStrings.Slider_nmocskr_label.Value" Value="Ползунок" />
+			<Item Name="LocalizableStrings.TabContainer_27afdc4b9997357bc28a1c6d6263709e_caption.Value" Value="video" />
+			<Item Name="LocalizableStrings.TabContainer_27bceb21c66178867cf3b4a9ad8ea17c_caption.Value" Value="TExt" />
+			<Item Name="LocalizableStrings.TabContainer_b0qc1xj_caption.Value" Value="other materials" />
+		</Items>
+	</Group>
+</Resources>

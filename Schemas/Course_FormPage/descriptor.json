@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "b88abe67-e72c-4aba-bde9-fd68927a90d0",
+    "Name": "Course_FormPage",
+    "ModifiedOnUtc": "\/Date(1655394309000)\/",
+    "Parent": {
+      "UId": "0f8eb896-7b62-4dfa-bd55-a414f50932a7",
+      "Name": "PageWithLeftAreaTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Страница записи Courses"
+  }
+}

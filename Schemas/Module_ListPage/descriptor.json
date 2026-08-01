@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ac84b85b-0315-4a8a-a6cd-be4be4d6ad7b",
+    "Name": "Module_ListPage",
+    "ModifiedOnUtc": "\/Date(1653383641000)\/",
+    "Parent": {
+      "UId": "a5678241-e5e0-f691-b825-84b6039d5fa2",
+      "Name": "BaseGridSectionTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Modules list page",
+    "DependsOn": []
+  }
+}

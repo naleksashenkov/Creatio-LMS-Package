@@ -1,0 +1,9 @@
+﻿{
+  "Descriptor": {
+    "UId": "632ca0b7-cc58-42fd-8f15-5d85e9c2e017",
+    "Name": "ManagerModule",
+    "ModifiedOnUtc": "\/Date(1653924664000)\/",
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Manager module for FreedomUI pages"
+  }
+}

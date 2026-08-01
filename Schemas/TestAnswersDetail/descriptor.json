@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e157a91c-c879-4617-8913-4b352406bb0e",
+    "Name": "TestAnswersDetail",
+    "ModifiedOnUtc": "\/Date(1653554686000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Test Answers\"",
+    "DependsOn": []
+  }
+}

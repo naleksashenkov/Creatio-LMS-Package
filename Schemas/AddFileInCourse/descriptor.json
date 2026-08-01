@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "acaab3fb-0d1e-4b2a-b78e-ea3ebb3b4062",
+    "Name": "AddFileInCourse",
+    "ModifiedOnUtc": "\/Date(1653389961000)\/",
+    "Parent": {
+      "UId": "21620f25-166f-42f1-8b4d-224a959040a3",
+      "Name": "BasePageProcessTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Add file in Course",
+    "DependsOn": []
+  }
+}

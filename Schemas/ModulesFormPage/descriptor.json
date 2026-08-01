@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "e08f509e-a54f-4d9e-ab81-7d4f9c9e51ab",
+    "Name": "ModulesFormPage",
+    "ModifiedOnUtc": "\/Date(1655381664000)\/",
+    "Parent": {
+      "UId": "0f8eb896-7b62-4dfa-bd55-a414f50932a7",
+      "Name": "PageWithLeftAreaTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Modules form page"
+  }
+}

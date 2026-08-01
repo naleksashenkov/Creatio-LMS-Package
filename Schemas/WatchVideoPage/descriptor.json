@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c8236644-5c80-446e-9b70-8d496768e9b3",
+    "Name": "WatchVideoPage",
+    "ModifiedOnUtc": "\/Date(1653478358000)\/",
+    "Parent": {
+      "UId": "5826ff24-46c6-4169-9223-2aaad9ec2e18",
+      "Name": "BasePageSimpleProcessTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Watch Video Page",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "42e7d3e1-9e6a-40a6-91a1-1afea886070e",
+    "Name": "Question",
+    "ModifiedOnUtc": "\/Date(1653552653000)\/",
+    "Parent": {
+      "UId": "21620f25-166f-42f1-8b4d-224a959040a3",
+      "Name": "BasePageProcessTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Question",
+    "DependsOn": []
+  }
+}

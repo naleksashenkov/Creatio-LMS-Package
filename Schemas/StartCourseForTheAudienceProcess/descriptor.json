@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "685b80b4-a675-4014-8cbf-c2b5f0f05a67",
+    "Name": "StartCourseForTheAudienceProcess",
+    "ModifiedOnUtc": "\/Date(1654517249000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Start course for the audience",
+    "DependsOn": []
+  }
+}

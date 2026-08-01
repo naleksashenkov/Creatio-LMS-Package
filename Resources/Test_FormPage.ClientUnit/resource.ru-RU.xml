@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Страница записи Tests" />
+			<Item Name="LocalizableStrings.Button_adcyocq_caption.Value" Value="Add Answer" />
+			<Item Name="LocalizableStrings.Button_gzc8hmn_caption.Value" Value="Start Test" />
+			<Item Name="LocalizableStrings.Button_kp1as6c_caption.Value" Value="Copy test" />
+			<Item Name="LocalizableStrings.Button_p1v14cp_caption.Value" Value="Add Question" />
+			<Item Name="LocalizableStrings.Button_upcmua2_caption.Value" Value="Send for approval" />
+			<Item Name="LocalizableStrings.CancelButton_caption.Value" Value="Отмена" />
+			<Item Name="LocalizableStrings.ExpansionPanel_i2a1scp_title.Value" Value="Data Filling Scale" />
+			<Item Name="LocalizableStrings.ExpansionPanel_op8skv9_title.Value" Value="Main Information" />
+			<Item Name="LocalizableStrings.SaveButton_caption.Value" Value="Сохранить" />
+		</Items>
+	</Group>
+</Resources>

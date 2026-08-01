@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "70806f0b-7e47-42a5-af37-80589b4303bd",
+    "Name": "Module",
+    "ModifiedOnUtc": "\/Date(1655391945000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Modules"
+  }
+}

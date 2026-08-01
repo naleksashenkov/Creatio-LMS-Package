@@ -1,0 +1,252 @@
+= MetaData.Schema.UId "fa454fb9-c295-43eb-aa56-018b2357f9d3"
+= MetaData.Schema.A2 "Course"
+= MetaData.Schema.A5 "6f71e54c-1960-40c9-94f6-073fd67699ab"
+= MetaData.Schema.B6 "5cf464e8-8078-48dc-ea7e-244896d46205"
+= MetaData.Schema.EG1.UId "35ed072d-b64b-48d9-a321-be185b27409b"
+= MetaData.Schema.EG1.A2 "CourseEventsProcess"
+= MetaData.Schema.EG1.A5 "6f71e54c-1960-40c9-94f6-073fd67699ab"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "0.0.0.0"
+= MetaData.Schema.EG1.FJ1 []
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK3 []
+= MetaData.Schema.EG1.BK4 []
++ MetaData.Schema.EG1.Labels []
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D29 "null"
++ MetaData.Schema.D30 "null"
++ MetaData.Schema.D31 "null"
++ MetaData.Schema.D4 "22d97f89-649b-4724-a9ec-8e6b6837fa86"
++ MetaData.Schema.D2 {
+  "UId": "22d97f89-649b-4724-a9ec-8e6b6837fa86",
+  "A2": "Name",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "6f71e54c-1960-40c9-94f6-073fd67699ab",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E2": 1,
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "9086fcfe-d31a-d310-3403-8aa185ae65af",
+  "A2": "NotiSupervisor",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "2585201a-763f-a109-3bab-fda9b5ee2a5f",
+  "A2": "NotiStudent",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "90b65bf8-0ffc-4141-8779-2420877af907"
+}
++ MetaData.Schema.D2 {
+  "UId": "43133f52-9ad6-4d40-afab-9efa65a1b121",
+  "A2": "Deadline",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "77d30e48-929e-1f54-dfca-c98a5f305a13",
+  "A2": "GradeType",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "93464d35-4807-4387-a122-4fdd93416b6e",
+  "E6": true,
+  "E17": "GradeTypeId",
+  "E18": "GradeTypeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "49bdae0d-2455-cd7a-b0c4-cb80d5231c16",
+  "A2": "Type",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "f7c70f9f-8dd8-4561-b5f7-cf9ad9191314",
+  "E6": true,
+  "E17": "TypeId",
+  "E18": "TypeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "8d907c53-1660-2f4c-155b-077ed4d0c7e5",
+  "A2": "Status",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "73c7ecc6-0c99-4f38-bba7-670d2264bc80",
+  "E6": true,
+  "E12": {
+    "FB1": 1,
+    "FB2": "a9683474-49f9-48a0-8451-ea55e2faaa1a"
+  },
+  "E17": "StatusId",
+  "E18": "StatusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "7bb7e52a-8e88-3c26-e3b9-d38726ec8da7",
+  "A2": "ModulesRemain",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "4910effb-a3c9-f7e2-28ca-8be8a74eb18f",
+  "A2": "ModulesFinished",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+}
++ MetaData.Schema.D2 {
+  "UId": "d3be4c81-0be7-b0fc-0a93-75253836ad82",
+  "A2": "DateStart",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "603d4960-a1a2-45e9-b232-206a54421b01"
+}
++ MetaData.Schema.D2 {
+  "UId": "5c291969-bd15-5592-534e-61c3e3a3e23a",
+  "A2": "StudentName",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "StudentNameId",
+  "E18": "StudentNameName"
+}
++ MetaData.Schema.D2 {
+  "UId": "f5b5963b-e92e-d8e7-d788-63739926a1ae",
+  "A2": "Module",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "dfcfbe8a-937d-4bb0-b38d-b0b8fd416c43",
+  "E6": true,
+  "E17": "ModuleId",
+  "E18": "ModuleName"
+}
++ MetaData.Schema.D2 {
+  "UId": "bf92f3d0-e13f-bde9-1826-1203a09a51e1",
+  "A2": "MaterialsEducation",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "184d0592-5c99-4e45-88c4-ae0608113520",
+  "E6": true,
+  "E17": "MaterialsEducationId",
+  "E18": "MaterialsEducationName"
+}
++ MetaData.Schema.D2 {
+  "UId": "f32770d4-f141-d29c-b04e-e4676c5a4fd5",
+  "A2": "CurrentModule",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "70806f0b-7e47-42a5-af37-80589b4303bd",
+  "E6": true,
+  "E17": "CurrentModuleId",
+  "E18": "CurrentModuleName"
+}
++ MetaData.Schema.D2 {
+  "UId": "57bd4049-4ea5-ec24-6403-64ffb77633a5",
+  "A2": "TitleCourse",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "E6": true,
+  "E17": "TitleCourseId",
+  "E18": "TitleCourseName"
+}
++ MetaData.Schema.D2 {
+  "UId": "e5114891-e70e-71d0-bede-76316e8140cc",
+  "A2": "CaseStart",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "eb869636-1cf4-449a-9316-a37956d6c35e",
+  "E6": true,
+  "E12": {
+    "FB1": 1,
+    "FB2": "c4650ffc-8037-4fe8-840c-86d0bccffc8a"
+  },
+  "E17": "CaseStartId",
+  "E18": "CaseStartName"
+}
++ MetaData.Schema.D2 {
+  "UId": "2b811f6c-fc19-2dfd-00ad-4438ec133d3e",
+  "A2": "CourseCompletion",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "598ef0d8-160d-e3c3-b8b1-6aac011a1c61",
+  "A2": "Grade",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "a3308bc2-0426-2393-f80f-14975d3474d6",
+  "A2": "TimePassing",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "a8329157-16c1-13b3-33d4-d84e9217e661",
+  "A2": "Test",
+  "A3": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A4": "fa454fb9-c295-43eb-aa56-018b2357f9d3",
+  "A5": "137db8e4-6922-4a9d-82eb-acac35dc227d",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "0c33a04e-ea1d-4841-a719-360ce1c06c41",
+  "E6": true,
+  "E17": "TestId",
+  "E18": "TestName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","22d97f89-649b-4724-a9ec-8e6b6837fa86","9086fcfe-d31a-d310-3403-8aa185ae65af","2585201a-763f-a109-3bab-fda9b5ee2a5f","43133f52-9ad6-4d40-afab-9efa65a1b121","77d30e48-929e-1f54-dfca-c98a5f305a13","49bdae0d-2455-cd7a-b0c4-cb80d5231c16","8d907c53-1660-2f4c-155b-077ed4d0c7e5","7bb7e52a-8e88-3c26-e3b9-d38726ec8da7","4910effb-a3c9-f7e2-28ca-8be8a74eb18f","d3be4c81-0be7-b0fc-0a93-75253836ad82","5c291969-bd15-5592-534e-61c3e3a3e23a","f5b5963b-e92e-d8e7-d788-63739926a1ae","bf92f3d0-e13f-bde9-1826-1203a09a51e1","f32770d4-f141-d29c-b04e-e4676c5a4fd5","57bd4049-4ea5-ec24-6403-64ffb77633a5","e5114891-e70e-71d0-bede-76316e8140cc","2b811f6c-fc19-2dfd-00ad-4438ec133d3e","598ef0d8-160d-e3c3-b8b1-6aac011a1c61","a3308bc2-0426-2393-f80f-14975d3474d6","a8329157-16c1-13b3-33d4-d84e9217e661"]
+= MetaData.Schema.D20.A2 "CourseEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
+- MetaData.Schema.D20.FA4
+- MetaData.Schema.D20.FA5
+- MetaData.Schema.D20.FA6
+- MetaData.Schema.D20.FA7
+- MetaData.Schema.D20.FA11
+- MetaData.Schema.D20.FA12
+- MetaData.Schema.D20.FA15
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

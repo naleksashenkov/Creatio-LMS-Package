@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "184d0592-5c99-4e45-88c4-ae0608113520",
+    "Name": "EducationMaterial",
+    "ModifiedOnUtc": "\/Date(1653405728000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Materials for Education",
+    "DependsOn": []
+  }
+}

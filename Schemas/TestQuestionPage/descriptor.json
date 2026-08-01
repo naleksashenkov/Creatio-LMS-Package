@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d293a635-2f6e-4d20-a198-74a1bca82b3c",
+    "Name": "TestQuestionPage",
+    "ModifiedOnUtc": "\/Date(1653554850000)\/",
+    "Parent": {
+      "UId": "d3cc497c-f286-4f13-99c1-751c468733c0",
+      "Name": "BasePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Card schema: \"Test Question\"",
+    "DependsOn": []
+  }
+}

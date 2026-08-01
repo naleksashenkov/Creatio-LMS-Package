@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "93464d35-4807-4387-a122-4fdd93416b6e",
+    "Name": "CourseGradeType",
+    "ModifiedOnUtc": "\/Date(1653382236000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Course Grade Type",
+    "DependsOn": []
+  }
+}
